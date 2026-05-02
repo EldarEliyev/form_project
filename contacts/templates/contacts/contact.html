@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Əlaqə Formu</title>
+</head>
+<body>
+    <h1>Bizimlə Əlaqə</h1>
+    
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Göndər</button>
+    </form>
+</body>
+</html>
